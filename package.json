@@ -1,0 +1,43 @@
+{
+  "name": "apex-digital",
+  "version": "1.0.0",
+  "description": "",
+  "scripts": {
+    "dev": "node --import=./env.mjs node_modules/next/dist/bin/next dev",
+    "build": "next build --webpack",
+    "start": "node --import=./env.mjs node_modules/next/dist/bin/next start",
+    "setup": "node --env-file-if-exists=.apex.local setup.mjs",
+    "cf:build": "opennextjs-cloudflare build",
+    "cf:check": "npm run cf:build && wrangler deploy --dry-run",
+    "preview": "npm run cf:build && wrangler dev --local",
+    "deploy": "npm run cf:build && wrangler deploy",
+    "precf:build": "node env.mjs",
+    "local": "node local.mjs",
+    "github": "node github.mjs"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@fontsource-variable/manrope": "^5.3.2",
+    "@opennextjs/cloudflare": "^1.21.0",
+    "@tailwindcss/postcss": "^4.3.5",
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "@ui-sdk/core": "0.1.0-beta.13",
+    "@ui-sdk/react": "0.1.0-beta.13",
+    "lucide-react": "^1.91.0",
+    "next": "^16.5.1",
+    "postgres": "^4.3.0",
+    "prettier": "^3.10.3",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "tailwindcss": "^4.3.5",
+    "typescript": "^7.0.2",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "wrangler": "^4.173.1"
+  }
+}

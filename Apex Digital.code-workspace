@@ -1,0 +1,18 @@
+{
+  "folders": [{ "name":"Apex Digital", "path":"." }],
+  "settings": {
+    "files.exclude": {
+      "**/.next": true,
+      "**/.open-next": true,
+      "**/.wrangler": true,
+      "**/node_modules": true,
+      "**/.apex-data": true,
+      "**/*.tsbuildinfo": true
+    },
+    "files.watcherExclude": {
+      "**/.apex-data/**": true,
+      "**/.open-next/**": true,
+      "**/.next/**": true
+    }
+  }
+}
